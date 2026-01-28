@@ -1,0 +1,11 @@
+google-adk
+google-genai
+
+# ML Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+pycaret>=3.0.0
+
+# Frontend
+streamlit
+requests
